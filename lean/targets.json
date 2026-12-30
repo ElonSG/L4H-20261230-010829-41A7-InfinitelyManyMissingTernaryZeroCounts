@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-010829-41A7-InfinitelyManyMissingTernaryZeroCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "68fef299cf3cd39554d0f71df513edf5d26510bee4828d2e43a294009bc7b3c8",
+      "source": {
+        "revision": "7af0420370193a34975f80fdbf93645444c3ee7a",
+        "path": "README.md",
+        "sha256": "466e69df075d2789d3b07716f21082e07a956d3f635479c52b690dcaff37f6e2",
+        "authors": [
+          "David W. Wilson"
+        ],
+        "locator": "OEIS A036462, revision 27, line 6, Conjecture 2",
+        "prior_credit": "David W. Wilson posed both conjectures in the OEIS entry. Antti Karttunen edited the comments. Yagub N. Aliyev proved that long zero blocks occur, which gives unbounded attained counts. Xuyi Ren and Christian Roettger computed digit statistics through one million exponents."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many nonnegative integers that never occur as the zero count of a power of two?",
+          "title": "Infinitely many missing ternary zero counts",
+          "value": "Decide whether the complement of the range of zero counts is infinite."
+        },
+        "zh": {
+          "statement": "是否有无穷多个非负整数从不作为二的幂的零数字计数出现？",
+          "title": "三进制零数字计数有无穷多个缺值",
+          "value": "判定零数字计数的值域补集是否无限。"
+        }
+      }
+    }
+  }
 }

@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Conjecture 2: This sequence is infinite.",
+      "id": "conjecture",
+      "lean_fragment": "Set.Infinite {z : ℕ | ∀ n : ℕ, wilsonZeroCount n ≠ z}",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7af0420370193a34975f80fdbf93645444c3ee7a",
+  "reading": {
+    "en": {
+      "contribution": "The conclusion concerns the cardinality of the complement of the range. Excluding the fixed finite list would supply only finitely many missing counts.",
+      "credit": "David W. Wilson posed both conjectures in the OEIS entry. Antti Karttunen edited the comments. Yagub N. Aliyev proved that long zero blocks occur, which gives unbounded attained counts. Xuyi Ren and Christian Roettger computed digit statistics through one million exponents.",
+      "motivation": "Decide whether the complement of the range of zero counts is infinite.",
+      "statement": "Are there infinitely many nonnegative integers that never occur as the zero count of a power of two?",
+      "title": "Infinitely many missing ternary zero counts"
+    },
+    "zh": {
+      "contribution": "判定零数字计数的值域补集是否无限。",
+      "credit": "David W. Wilson 在 OEIS 条目中提出两条猜想，Antti Karttunen 编辑了评注。Yagub N. Aliyev 证明了长零段可以出现，因此实际取到的计数无界。Xuyi Ren 与 Christian Roettger 计算了截至一百万指数的数位统计。",
+      "motivation": "判定零数字计数的值域补集是否无限。",
+      "statement": "是否有无穷多个非负整数从不作为二的幂的零数字计数出现？",
+      "title": "三进制零数字计数有无穷多个缺值"
+    }
+  },
+  "repository": "lean4human/L4H-20261230-010829-41A7-InfinitelyManyMissingTernaryZeroCounts",
+  "review_scope": {
+    "boundary_cases": "The power at exponent zero is one and contributes a count of zero.",
+    "correspondence": {
+      "conclusion": "Are there infinitely many nonnegative integers that never occur as the zero count of a power of two?",
+      "correspondence": "The missing-count set contains exactly the natural numbers that differ from all zero counts. The assertion asks for infinitely many members of this set.",
+      "definitions": "Lean counts zeros in the little-endian base-three digit list. Order does not affect the count.",
+      "hypotheses": "For a nonnegative integer $n$, count the zeros in the ordinary base-three expansion of $2^n$, without leading zeros. The expansion of $2^0$ is the single digit $1$.",
+      "reviewer": "site-review-qLvOsNTagXb9QWPbtOj3YKzdK9ifDtn8lFUciMwh-gE",
+      "scope": "The exponent and the digit count range over natural numbers. The fixed list is taken from the same edition.",
+      "source_statement": "Conjecture 2: This sequence is infinite."
+    },
+    "dependencies": "Mathlib natural-number digits, list counting and finite or infinite sets.",
+    "domains": "All nonnegative integer exponents are used. The second conjecture concerns all nonnegative integer counts.",
+    "nonvacuity": "The standard digit expansion is defined for every positive integer power of two.",
+    "preparer": "site-publication-7af0420370193a34975f80fdbf93645444c3ee7a",
+    "reviewer": "site-review-qLvOsNTagXb9QWPbtOj3YKzdK9ifDtn8lFUciMwh-gE",
+    "source_sha256": "466e69df075d2789d3b07716f21082e07a956d3f635479c52b690dcaff37f6e2",
+    "target_digest": "68fef299cf3cd39554d0f71df513edf5d26510bee4828d2e43a294009bc7b3c8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David W. Wilson"
+    ],
+    "locator": "OEIS A036462, revision 27, line 6, Conjecture 2",
+    "path": "README.md",
+    "prior_credit": "David W. Wilson posed both conjectures in the OEIS entry. Antti Karttunen edited the comments. Yagub N. Aliyev proved that long zero blocks occur, which gives unbounded attained counts. Xuyi Ren and Christian Roettger computed digit statistics through one million exponents.",
+    "revision": "7af0420370193a34975f80fdbf93645444c3ee7a",
+    "sha256": "466e69df075d2789d3b07716f21082e07a956d3f635479c52b690dcaff37f6e2"
+  },
+  "source_digest": "466e69df075d2789d3b07716f21082e07a956d3f635479c52b690dcaff37f6e2",
+  "sources": {
+    "README.md": {
+      "sha256": "466e69df075d2789d3b07716f21082e07a956d3f635479c52b690dcaff37f6e2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wilsonZeroCount (n : ℕ) : ℕ :=\n  (Nat.digits 3 (2 ^ n)).count 0\n\ndef wishpool_target_prop : Prop :=\n  Set.Infinite {z : ℕ | ∀ n : ℕ, wilsonZeroCount n ≠ z}\n",
+    "state": "preparing",
+    "target_digest": "68fef299cf3cd39554d0f71df513edf5d26510bee4828d2e43a294009bc7b3c8"
+  },
+  "target_id": "proposition"
+}

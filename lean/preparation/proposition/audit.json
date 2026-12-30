@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Count zero is attained already at exponent zero and therefore is correctly excluded from the missing-count set. Adding finitely many boundary counts cannot create infinitude.",
+      "clause": "conjecture",
+      "conclusion": "Set.Infinite applies to the full complement of the attained count range. It does not merely assert that the finite displayed set or the range itself is unbounded.",
+      "definitions": "The same digit-count function is used as in the first conjecture. The defining universal inequality is exactly nonmembership in its range, as checked in Lean.",
+      "dependencies": "The model uses natural exponentiation, ordinary base-three digits and list counts, together with the standard infinite-set predicate; no background theorem supplies the desired complement.",
+      "hypotheses": "The target assumes neither the first conjecture nor any asymptotic distribution. Exponents and candidate counts may both be zero under the related entry's convention.",
+      "nonvacuity": "The count function is defined at every natural exponent. Its complement is a meaningful subset of naturals whose infinitude is a separate unresolved claim, not an imposed assumption.",
+      "quantifiers": "The set variable ranges over every natural zero count, and membership requires inequality for every natural exponent before infinitude is asserted.",
+      "scope_and_credit": "The second sentence of line six is Wilson's second conjecture. The registration, readable origin reference and both translations retain his credit and the editor attribution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6ede0487e8faa94b983e9bddb5702b311415ad6094088ef2ac4790fe7ad8b60f",
+  "repository": "lean4human/L4H-20261230-010829-41A7-InfinitelyManyMissingTernaryZeroCounts",
+  "reviewer_operation": "site-review-qLvOsNTagXb9QWPbtOj3YKzdK9ifDtn8lFUciMwh-gE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed entry's second conjecture says that the described sequence of unattained zero counts is infinite. The target explicitly forms all natural counts differing from the zero count at every natural exponent and asserts that this set is infinite. It does not mistake infinitude of attained counts or exclusion of the finite printed list for this stronger complement statement. All count and exponent boundaries follow the related entry.",
+  "source_digest": "466e69df075d2789d3b07716f21082e07a956d3f635479c52b690dcaff37f6e2",
+  "target_id": "proposition"
+}
